@@ -1,6 +1,6 @@
 {
   "name": "create-crossly-app",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Start a Crossly integration in one command: a Next.js storefront, webhook receivers for Express and Cloudflare Workers, a seller bot, or a Sign in with Crossly OAuth app.",
   "type": "module",
   "bin": {

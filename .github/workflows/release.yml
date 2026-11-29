@@ -114,7 +114,7 @@ jobs:
           if npm view "create-crossly-app@$version" version >/dev/null 2>&1; then
             echo "create-crossly-app@$version is already on npm; skipping"
           else
-            npm publish "$tgz" --provenance --access public
+            npm publish "./$tgz" --provenance --access public
           fi
 
   github-release:
