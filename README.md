@@ -88,6 +88,9 @@ gh attestation verify create-crossly-app-0.1.0.tgz -R crossly-dev/create-crossly
 
 ## Links
 
+- [Create a free Crossly account](https://crossly.net/register)
+- [API quickstart](https://crossly.net/docs/api-quickstart)
+- [All Crossly developer tools](https://github.com/crossly-dev)
 - [Crossly API docs](https://crossly.net/docs) · [Authentication & scopes](https://crossly.net/docs/api-authentication) · [Webhooks](https://crossly.net/docs/api-webhooks)
 - [`@crossly/sdk`](https://github.com/crossly-dev/crossly-sdk) · [`@crossly/embed`](https://github.com/crossly-dev/crossly-embed) · [`crossly-webhooks-js`](https://github.com/crossly-dev/crossly-webhooks-js) (one-line adapters for Express, Fastify, Hono, Next.js, Koa)
 - Security issues: [private vulnerability reporting](https://github.com/crossly-dev/create-crossly-app/security/advisories/new)
