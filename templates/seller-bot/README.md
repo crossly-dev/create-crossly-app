@@ -17,7 +17,7 @@ cp .env.example .env      # set CROSSLY_PAT and NOTIFY_WEBHOOK_URL
 __PM_START__
 ```
 
-1. **Token.** Crossly → **Settings → API & webhooks → Create token** with `sales:read` and `listings:read`, plus
+1. **Token.** Crossly → **Settings → API & developers → Personal Access Tokens → Create token** with `sales:read` and `listings:read`, plus
    `listings:write` if the price drop should change prices. A token missing a scope gets a `403 insufficient_scope`
    naming the scope it needs.
 2. **Where alerts go.** A [Slack incoming webhook](https://api.slack.com/messaging/webhooks) or a
