@@ -21,7 +21,7 @@ __PM_EXEC__ wrangler secret put CROSSLY_WEBHOOK_SECRET
 __PM_DEPLOY__
 ```
 
-Then in Crossly open **Settings → API & webhooks → Webhooks → Add endpoint**, paste
+Then in Crossly open **Settings → API & developers → Webhooks → Add endpoint**, paste
 `https://__WORKER_NAME__.<your-subdomain>.workers.dev/webhooks/crossly`, and press **Send test**:
 `wrangler tail` shows `[test] Hello from Crossly!`. The signing secret is shown once, when you add the endpoint.
 
