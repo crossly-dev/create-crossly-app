@@ -12,7 +12,7 @@ cp .env.example .env.local   # set NEXT_PUBLIC_CROSSLY_PK=crossly_pk_live_…
 __PM_DEV__                   # http://localhost:3000
 ```
 
-Get the key in Crossly under **Settings → Embeds** (or `POST /v1/embeds/keys` with the API). Optionally restrict it to
+Get the key in Crossly under **Settings → API & developers → Embed keys** (or `POST /v1/embeds/keys` with the API). Optionally restrict it to
 your domains there. A publishable key is designed to be public: it reads your own active listings and starts a
 checkout, nothing else. **Never** use a personal access token (`crossly_pat_…`) in a web page; the app refuses one.
 
