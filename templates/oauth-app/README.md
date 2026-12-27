@@ -7,7 +7,7 @@ read.
 
 ## Run it
 
-1. In Crossly, open **Settings → API & webhooks → OAuth apps** and register an app. Add the redirect URI
+1. In Crossly, open **Settings → API & developers → OAuth apps** and register an app. Add the redirect URI
    `http://localhost:3000/callback`. Copy the client id, and the client secret if it is a confidential app (shown once).
 2. Then:
 
