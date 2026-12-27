@@ -12,7 +12,7 @@ cp .env.example .env        # paste CROSSLY_WEBHOOK_SECRET
 __PM_DEV__                  # http://localhost:3000/webhooks/crossly
 ```
 
-1. In Crossly, open **Settings → API & webhooks → Webhooks → Add endpoint**. Paste your public URL ending in
+1. In Crossly, open **Settings → API & developers → Webhooks → Add endpoint**. Paste your public URL ending in
    `/webhooks/crossly`, pick events (none = all of them), and copy the signing secret into `.env`. It is shown once.
 2. While you build, forward live events to this machine without a tunnel, using the
    [Crossly CLI](https://github.com/crossly-dev/crossly-cli): `__PM_DLX__ @crossly/cli login`, then
