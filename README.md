@@ -1,13 +1,23 @@
-# create-crossly-app
+<p align="center">
+  <a href="https://crossly.net"><img src="https://crossly.net/logo.png" alt="Crossly" height="64"></a>
+</p>
+<h1 align="center">create-crossly-app</h1>
+<p align="center">Start a Crossly integration in one command: storefront, webhook receiver, seller bot and Sign in with Crossly starters.</p>
+<p align="center">
+  <a href="https://crossly.net"><img src="https://raw.githubusercontent.com/crossly-dev/.github/main/badges/official-sdk.svg" alt="Official Crossly SDK" height="28"></a><br>
+  <a href="https://www.npmjs.com/package/create-crossly-app"><img src="https://img.shields.io/npm/v/create-crossly-app" alt="npm"></a>
+  <a href="https://www.npmjs.com/package/create-crossly-app"><img src="https://img.shields.io/npm/dm/create-crossly-app" alt="npm downloads"></a>
+  <a href="https://github.com/crossly-dev/create-crossly-app/actions/workflows/ci.yml"><img src="https://github.com/crossly-dev/create-crossly-app/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/crossly-dev/create-crossly-app/blob/main/LICENSE"><img src="https://img.shields.io/github/license/crossly-dev/create-crossly-app" alt="License"></a>
+</p>
+<p align="center">
+  <a href="https://crossly.net/docs">Docs</a> ·
+  <a href="https://crossly.net/docs/api-quickstart">Guide</a> ·
+  <a href="https://crossly.net/register">Free account</a> ·
+  <a href="https://github.com/crossly-dev">All Crossly repos</a>
+</p>
 
-[![ci](https://github.com/crossly-dev/create-crossly-app/actions/workflows/ci.yml/badge.svg)](https://github.com/crossly-dev/create-crossly-app/actions/workflows/ci.yml)
-[![release](https://github.com/crossly-dev/create-crossly-app/actions/workflows/release.yml/badge.svg)](https://github.com/crossly-dev/create-crossly-app/actions/workflows/release.yml)
-[![npm](https://img.shields.io/npm/v/create-crossly-app.svg)](https://www.npmjs.com/package/create-crossly-app)
-[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-
-Start a [Crossly](https://crossly.net) integration in one command. Every template is a complete project, with its own
-README, a `.env.example` and tests, and CI scaffolds, installs, typechecks, builds and tests every one of them on each
-change.
+## Quick start
 
 ```sh
 npx create-crossly-app my-app
@@ -17,6 +27,12 @@ pnpm create crossly-app my-app
 yarn create crossly-app my-app
 bun create crossly-app my-app
 ```
+
+## Overview
+
+Start a [Crossly](https://crossly.net) integration in one command. Every template is a complete project, with its own
+README, a `.env.example` and tests, and CI scaffolds, installs, typechecks, builds and tests every one of them on each
+change.
 
 It asks for a directory, a template, a package manager, and whether to install. No prompts in scripts and CI:
 
@@ -70,15 +86,15 @@ Zero runtime dependencies; Node 20+.
 npm test                 # node:test: registry, scaffolding, prompts (with piped answers), flags, the bin
 ```
 
-Templates live in [`templates/`](templates) as real projects (Dependabot keeps their dependencies current). Files
+Templates live in [`templates/`](https://github.com/crossly-dev/create-crossly-app/tree/main/templates) as real projects (Dependabot keeps their dependencies current). Files
 that npm would drop from the tarball are stored as `_gitignore` and `_env.example` and renamed on scaffold; `__APP_NAME__`
-and `__PM_*__` placeholders are filled in. [CI](.github/workflows/ci.yml) packs the CLI, scaffolds every template from
+and `__PM_*__` placeholders are filled in. [CI](https://github.com/crossly-dev/create-crossly-app/blob/main/.github/workflows/ci.yml) packs the CLI, scaffolds every template from
 the tarball with `npx … --yes`, and runs each project's install, typecheck, build and tests (with npm, and pnpm for two of
 them), weekly as well as on every change.
 
 ## Verifying what you install
 
-Releases are built by [`release.yml`](.github/workflows/release.yml): the tarball attached to each GitHub Release carries
+Releases are built by [`release.yml`](https://github.com/crossly-dev/create-crossly-app/blob/main/.github/workflows/release.yml): the tarball attached to each GitHub Release carries
 a signed build provenance attestation, and the npm package is published with provenance.
 
 ```sh
@@ -97,4 +113,14 @@ gh attestation verify create-crossly-app-0.1.0.tgz -R crossly-dev/create-crossly
 
 ## License
 
-[MIT](LICENSE)
+[MIT](https://github.com/crossly-dev/create-crossly-app/blob/main/LICENSE)
+
+---
+
+<p align="center">
+  <a href="https://crossly.net"><img src="https://raw.githubusercontent.com/crossly-dev/.github/main/badges/crossly.svg" alt="Crossly"></a>
+</p>
+<p align="center">
+  <b>Crossly</b>: list once, sell everywhere.<br>
+  <a href="https://crossly.net">Website</a> · <a href="https://crossly.net/docs">API docs</a> · <a href="https://github.com/crossly-dev/crossly-sdk">SDK</a> · <a href="https://github.com/crossly-dev/crossly-cli">CLI</a> · <a href="https://github.com/crossly-dev/crossly-mcp">MCP</a> · <a href="https://github.com/crossly-dev">All repos</a>
+</p>
